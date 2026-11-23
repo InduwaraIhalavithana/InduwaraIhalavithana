@@ -12,7 +12,7 @@ I look at problems people face in Sri Lanka, build a solution end to end, and pu
 |---|---|---|---|
 | **[SmartAgri](https://github.com/Ravindu08/SmartAgri)** | AI-powered agribusiness platform: explainable crop recommendations for all 25 districts, farm management, weather advisory and a marketplace. Team of 4. | React · FastAPI · PostgreSQL · XGBoost · Docker · GitHub Actions · Azure | [Demo video](https://lnkd.in/p/g42mwwTA) |
 | **[Sharing Excess](https://github.com/InduwaraIhalavithana/Sharing-Excess)** | Food redistribution platform connecting donors with nearby recipients and NGOs: nearest-district matching, stock-tracked requests, events, live notifications. | React · TypeScript · FastAPI · PostgreSQL · Leaflet · Docker | [Demo video](https://lnkd.in/p/g4cekeV8) |
-| **[ConferenceHub](https://github.com/InduwaraIhalavithana/Conference-Manager)** | Conference registration and check-in: email-code sign-up, QR tickets, waitlists, QR check-in and admin analytics. | React · TypeScript · FastAPI · PostgreSQL · Docker · GitHub Actions | [Demo video](https://lnkd.in/p/g9dPTWVa) |
+| **[ConferenceHub](https://github.com/InduwaraIhalavithana/Conference-Manager)** | Conference platform rebuilt as v3: email-code sign-up and QR tickets, waitlists, an offline check-in desk, live Q&A and session feedback, in three languages. | Next.js · TypeScript · GraphQL · FastAPI · MongoDB · Redis | [Screenshots](https://github.com/InduwaraIhalavithana/Conference-Manager#readme) |
 | **[Network Automation Lab](https://github.com/InduwaraIhalavithana/Network-Automation-Lab)** | Manual Netplan configuration vs. the same job from one Ansible playbook, on a two-VM lab. | Ansible · Ubuntu Server · Netplan | [Demo video](https://lnkd.in/p/gkB9Xt8K) |
 
 ## Research
@@ -23,9 +23,9 @@ I look at problems people face in Sri Lanka, build a solution end to end, and pu
 
 **Languages:** Python · TypeScript · JavaScript · Java · SQL · Bash
 **AI/ML:** XGBoost · Random Forest · scikit-learn · pandas · NumPy
-**Web:** React · Next.js · Tailwind CSS · FastAPI · SQLAlchemy · PostgreSQL
+**Web:** React · Next.js · Tailwind CSS · FastAPI · GraphQL · SQLAlchemy · PostgreSQL · MongoDB · Redis
 **DevOps:** Docker · nginx · GitHub Actions · Azure · Vercel
-**Testing:** pytest · Vitest · ESLint · Ruff
+**Testing:** pytest · Vitest · Playwright · ESLint · Ruff · mypy
 
 ## Currently
 
