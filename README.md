@@ -391,4 +391,4 @@ The aim is to help keep counterfeit medicine out of the supply chain. I lead the
 
 ## Away from the keyboard
 
-University tennis team · IEEE Student Branch volunteer · Microsoft Club volunteer
+University tennis team
