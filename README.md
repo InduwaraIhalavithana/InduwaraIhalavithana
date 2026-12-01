@@ -11,7 +11,7 @@ I look at problems people face in Sri Lanka, build a solution end to end, and pu
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **[SmartAgri](https://github.com/Ravindu08/SmartAgri)** | AI-powered agribusiness platform: explainable crop recommendations for all 25 districts, farm management, weather advisory and a marketplace. Team of 4. | React · FastAPI · PostgreSQL · XGBoost · Docker · GitHub Actions · Azure | [Demo video](https://lnkd.in/p/g42mwwTA) |
-| **[Sharing Excess](https://github.com/InduwaraIhalavithana/Sharing-Excess)** | Food redistribution platform connecting donors with nearby recipients and NGOs: nearest-district matching, stock-tracked requests, events, live notifications. | React · TypeScript · FastAPI · PostgreSQL · Leaflet · Docker | [Demo video](https://lnkd.in/p/g4cekeV8) |
+| **[Sharing Excess](https://github.com/InduwaraIhalavithana/Sharing-Excess)** | Platform for giving food and everyday essentials to people nearby, free, rebuilt as v3: nearest-district matching, stock that cannot be oversold, NGO events and live updates, in three languages. | Django · HTMX · Tailwind CSS · PostgreSQL + PostGIS · Redis · Celery · WebSockets · Docker | [Screenshots](https://github.com/InduwaraIhalavithana/Sharing-Excess#screenshots) |
 | **[ConferenceHub](https://github.com/InduwaraIhalavithana/Conference-Manager)** | Conference platform rebuilt as v3: email-code sign-up and QR tickets, waitlists, an offline check-in desk, live Q&A and session feedback, in three languages. | Next.js · TypeScript · GraphQL · FastAPI · MongoDB · Redis | [Screenshots](https://github.com/InduwaraIhalavithana/Conference-Manager#readme) |
 | **[Network Automation Lab](https://github.com/InduwaraIhalavithana/Network-Automation-Lab)** | Manual Netplan configuration vs. the same job from one Ansible playbook, on a two-VM lab. | Ansible · Ubuntu Server · Netplan | [Demo video](https://lnkd.in/p/gkB9Xt8K) |
 
@@ -21,11 +21,11 @@ I look at problems people face in Sri Lanka, build a solution end to end, and pu
 
 ## Tech I work with
 
-**Languages:** Python · TypeScript · JavaScript · Java · SQL · Bash
-**AI/ML:** XGBoost · Random Forest · scikit-learn · pandas · NumPy
-**Web:** React · Next.js · Tailwind CSS · FastAPI · GraphQL · SQLAlchemy · PostgreSQL · MongoDB · Redis
-**DevOps:** Docker · nginx · GitHub Actions · Azure · Vercel
-**Testing:** pytest · Vitest · Playwright · ESLint · Ruff · mypy
+- **Languages:** Python · TypeScript · JavaScript · Java · SQL · Bash
+- **AI/ML:** XGBoost · Random Forest · scikit-learn · pandas · NumPy
+- **Web:** React · Next.js · Tailwind CSS · FastAPI · Django · HTMX · GraphQL · SQLAlchemy · Celery · PostgreSQL · PostGIS · MongoDB · Redis
+- **DevOps:** Docker · nginx · GitHub Actions · Azure · Vercel
+- **Testing:** pytest · Vitest · Playwright · axe · k6 · Lighthouse CI · ESLint · Ruff · mypy
 
 ## Currently
 
