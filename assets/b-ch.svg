@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 145" role="img" aria-label="ConferenceHub">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".14"/></pattern><clipPath id="c"><rect width="1200" height="145" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="145" fill="url(#g)"/><rect width="1200" height="145" fill="url(#d)"/>
+<circle cx="1080" cy="29" r="109" fill="#fff" opacity=".07"><animate attributeName="r" values="102;119;102" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="145" r="72" fill="#fff" opacity=".07"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff">
+<text x="60" y="72" font-size="52" font-weight="700">ConferenceHub</text>
+<text x="60" y="116" font-size="27" opacity=".95">From registration to the door, with QR tickets</text>
+</g></svg>

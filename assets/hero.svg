@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Induwara Ihalavithana">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#312e81"/><stop offset="1" stop-color="#be185d"/></linearGradient>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".14"/></pattern><clipPath id="c"><rect width="1200" height="300" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="url(#g)"/><rect width="1200" height="300" fill="url(#d)"/>
+<circle cx="1080" cy="60" r="225" fill="#fff" opacity=".07"><animate attributeName="r" values="210;246;210" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="300" r="150" fill="#fff" opacity=".07"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff"><text x="60" y="70" font-size="24" opacity=".9">Hi, I'm</text>
+<text x="60" y="150" font-size="74" font-weight="700">Induwara Ihalavithana</text>
+<text x="60" y="208" font-size="32" opacity=".95">Full-stack &amp; AI/ML engineer</text>
+<text x="60" y="258" font-size="24" opacity=".88">Building software for real problems in Sri Lanka</text></g></svg>
