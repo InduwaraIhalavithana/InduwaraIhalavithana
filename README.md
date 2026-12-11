@@ -181,6 +181,9 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Local to Sri Lanka:** 25 districts, 15 agro zones and 34 soil types
 - **Three roles:** land owner, trader and admin, each with its own dashboard
 - **Safe demo checkout:** marketplace payments are simulated
+- **Live updates and alerts:** orders change on screen at once, and background jobs send weather alerts and task reminders
+- **Account safety:** two-step sign-in for admins, download your data, delete your account
+- **827 passing tests:** 380 backend, 83 frontend and 364 browser tests
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -189,13 +192,17 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-D9772B?style=for-the-badge&logo=scikitlearn&logoColor=white">
 <img alt="NumPy" src="https://img.shields.io/badge/NumPy-475569?style=for-the-badge&logo=numpy&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-B59B00?style=for-the-badge&logo=javascript&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
 <img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white">
 <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
 <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-B91C1C?style=for-the-badge&logo=sqlalchemy&logoColor=white">
+<img alt="Redis" src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white">
+<img alt="Celery" src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img alt="nginx" src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2E8B57?style=for-the-badge&logo=playwright&logoColor=white">
 <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
 </p>
@@ -221,17 +228,20 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **joblib** | Saves the trained model to a file so it does not have to learn again. |
 | **Python + FastAPI** | Two separate services: one for accounts, farms and orders, and one for AI predictions. |
 | **React** | Builds the interactive screens from reusable pieces. |
+| **TypeScript** | Checks the code that talks to the servers, so a changed field is caught early. |
 | **Vite** | Starts the website quickly while coding and packs it small for users. |
 | **Tailwind CSS** | Handles the styling and the layout on every screen size. |
 | **SWR** | Fetches data and keeps it fresh, so screens feel quick. |
 | **PostgreSQL** | Stores users, farms, crops, listings and orders. |
 | **SQLAlchemy + Alembic** | SQLAlchemy lets Python talk to the database; Alembic updates its structure safely. |
-| **JWT** | A signed digital pass that proves who you are after login. |
+| **Redis + Celery** | A queue and a worker that send e-mail and run scheduled jobs in the background. |
+| **WebSockets** | Tell an open page that something changed, so the screen updates without a reload. |
+| **JWT + httpOnly cookie** | A short signed pass proves who you are; the long-lived one stays where page scripts cannot read it. |
 | **Open-Meteo** | An outside service that supplies the live weather and forecast. |
 | **jsPDF** | Creates PDF files in the browser. |
 | **Docker + nginx** | Docker packs the services; nginx directs each visitor to the right one. |
 | **Azure** | The cloud computer set up to host the site (the demo is paused at times to save credit). |
-| **pytest + Vitest** | Test the server and the website automatically. |
+| **pytest + Vitest + Playwright** | Test the server, the website's code, and real journeys in a browser. |
 | **GitHub Actions** | Tests every change, then builds and publishes the Docker images. |
 
 **[View the code](https://github.com/Ravindu08/SmartAgri)** · **[Demo video](https://lnkd.in/p/g42mwwTA)** · **[Full gallery](https://github.com/Ravindu08/SmartAgri/blob/main/SCREENSHOTS.md)**
