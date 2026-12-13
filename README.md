@@ -80,7 +80,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **Celery** | A helper in the background that sends emails and runs timed jobs, so pages stay fast. |
 | **Django Channels + WebSockets** | Keeps a line open to the browser, so new requests appear instantly. |
 | **Web Push** | Notifications on your phone or computer, even when the site is closed. |
-| **django-allauth + Argon2** | Safe sign-in with email codes and two-step login. Passwords are stored scrambled. |
+| **django-allauth + Argon2** | Safe sign-in with email and password, confirmed by an emailed code at sign-up. Passwords are stored scrambled. |
 | **Docker Compose** | Packs the whole system so it starts the same way on any computer. |
 | **nginx + gunicorn + uvicorn** | nginx is the front door that receives visitors; the other two run the app behind it. |
 | **pytest** | Automatic tests that check every business rule. |
@@ -182,8 +182,8 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Three roles:** land owner, trader and admin, each with its own dashboard
 - **Safe demo checkout:** marketplace payments are simulated
 - **Live updates and alerts:** orders change on screen at once, and background jobs send weather alerts and task reminders
-- **Account safety:** two-step sign-in for admins, download your data, delete your account
-- **827 passing tests:** 380 backend, 83 frontend and 364 browser tests
+- **Account safety:** email verification, download your data, delete your account
+- **791 passing tests:** 351 backend, 83 frontend and 357 browser tests
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
