@@ -106,7 +106,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Seats are never overbooked**, even when many people register together
 - **Offline check-in desk** that sends its scans when the internet returns
 - **Live Q&A** during the event, then session ratings and analytics afterwards
-- **Over 300 automatic tests:** 176 for the API, 44 for the website and 81 in a real browser
+- **Over 500 automatic tests:** 215 for the API, 55 for the website and 269 runs in a real browser
 
 <p>
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
@@ -166,7 +166,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **Docker + uv** | Docker starts the databases with one command; uv installs the exact Python libraries. |
 | **GitHub Actions** | Runs all the checks on every pull request. |
 
-**[View the code](https://github.com/InduwaraIhalavithana/Conference-Manager)** · **[Everything explained in plain words](https://github.com/InduwaraIhalavithana/Conference-Manager/blob/master/docs/FEATURES_AND_TECH.md)**
+**[View the code](https://github.com/InduwaraIhalavithana/Conference-Manager)** · **[Everything explained in plain words](https://github.com/InduwaraIhalavithana/Conference-Manager/blob/main/docs/FEATURES_AND_TECH.md)**
 
 ---
 
