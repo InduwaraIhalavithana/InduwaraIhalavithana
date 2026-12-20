@@ -284,7 +284,7 @@ I gave a server a fixed network address by typing every step, then changed its n
 
 <a href="https://induwara-ihalavithana.vercel.app"><img src="assets/b-pf.svg" alt="My Portfolio" width="100%"></a>
 
-My website, with project case studies, research and CV, in English, Sinhala and Tamil.
+My website, in English, Sinhala and Tamil, with light and dark themes: project case studies, labs, research, my CV, and a free study guide of 31 slide decks for students who want to become full-stack or AI/ML engineers.
 
 <p>
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-475569?style=for-the-badge&logo=nextdotjs&logoColor=white">
@@ -298,7 +298,7 @@ My website, with project case studies, research and CV, in English, Sinhala and 
 <img alt="Vercel" src="https://img.shields.io/badge/Vercel-475569?style=for-the-badge&logo=vercel&logoColor=white">
 </p>
 
-<a href="https://induwara-ihalavithana.vercel.app"><img src="assets/portfolio.jpg" alt="Portfolio home page" width="70%"></a>
+<a href="https://induwara-ihalavithana.vercel.app"><img src="assets/portfolio-aurora.png" alt="Portfolio home page" width="70%"></a>
 
 #### What each technology does, in plain words
 
@@ -307,10 +307,11 @@ My website, with project case studies, research and CV, in English, Sinhala and 
 | **Next.js + React** | Build the pages ahead of time, so they open quickly. |
 | **TypeScript** | Catches mistakes before the site is published. |
 | **Tailwind CSS + shadcn/ui** | Styling, plus accessible ready-made buttons and menus. |
-| **Motion** | The animations. |
+| **Motion** | The slide animations in the study guide. |
 | **MDX** | Lets me write pages as simple text mixed with interactive pieces. |
 | **Vitest** | Tests the website's pieces automatically. |
 | **Vercel** | Hosts the site and republishes it whenever I update the code. |
+| **Security headers** | The site tells browsers not to guess file types, not to be framed by other sites, and to limit what it shares. |
 
 **[Visit the site](https://induwara-ihalavithana.vercel.app)** · **[View the code](https://github.com/InduwaraIhalavithana/My-Portfolio)**
 
