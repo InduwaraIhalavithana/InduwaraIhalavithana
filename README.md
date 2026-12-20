@@ -184,7 +184,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Safe demo checkout:** marketplace payments are simulated
 - **Live updates and alerts:** orders change on screen at once, and background jobs send weather alerts and task reminders
 - **Account safety:** email verification, download your data, delete your account
-- **791 passing tests:** 351 backend, 83 frontend and 357 browser tests
+- **930 passing tests:** 482 backend, 102 frontend and 346 browser tests
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
