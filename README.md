@@ -319,9 +319,9 @@ My website, in English, Sinhala and Tamil, with light and dark themes: project c
 
 ## Research
 
-**AI-Enhanced Blockchain Framework for Pharmaceutical Drug Transaction Traceability** (final-year group research, ongoing)
+**Blockchain and AI-Driven Pharmaceutical Supply Chain Framework for Secure Drug Traceability and Transaction Anomaly Detection** (final-year group research, ongoing)
 
-The aim is to help keep counterfeit medicine out of the supply chain. I lead the AI part.
+The aim is to make every step of a medicine's journey traceable and to flag unusual transactions in the supply chain. I lead the AI part.
 
 | Technology | What it does in this research |
 |---|---|
