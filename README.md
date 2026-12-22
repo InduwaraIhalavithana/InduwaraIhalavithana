@@ -91,7 +91,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **SonarCloud + Ruff + mypy** | Review code quality, style and data types to catch mistakes early. |
 | **GitHub Actions** | Runs the checks automatically when code changes. |
 
-**[View the code](https://github.com/InduwaraIhalavithana/Sharing-Excess)** · **[All screenshots](https://github.com/InduwaraIhalavithana/Sharing-Excess#screenshots)**
+**[View the code](https://github.com/InduwaraIhalavithana/Sharing-Excess)** · **[Demo video](https://lnkd.in/p/gKSmPbYW)** · **[All screenshots](https://github.com/InduwaraIhalavithana/Sharing-Excess#screenshots)**
 
 ---
 
