@@ -106,7 +106,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Seats are never overbooked**, even when many people register together
 - **Offline check-in desk** that sends its scans when the internet returns
 - **Live Q&A** during the event, then session ratings and analytics afterwards
-- **Over 500 automatic tests:** 215 for the API, 55 for the website and 269 runs in a real browser
+- **Over 500 automatic tests:** 232 for the API, 55 for the website and 269 runs in a real browser
 
 <p>
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
