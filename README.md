@@ -245,7 +245,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **pytest + Vitest + Playwright** | Test the server, the website's code, and real journeys in a browser. |
 | **GitHub Actions** | Tests every change, then builds and publishes the Docker images. |
 
-**[View the code](https://github.com/Ravindu08/SmartAgri)** · **[Demo video](https://lnkd.in/p/g42mwwTA)** · **[Full gallery](https://github.com/Ravindu08/SmartAgri/blob/main/SCREENSHOTS.md)**
+**[View the code](https://github.com/Ravindu08/SmartAgri)** · **[Demo video](https://lnkd.in/p/gjkBFh8F)** · **[Full gallery](https://github.com/Ravindu08/SmartAgri/blob/main/SCREENSHOTS.md)**
 
 ---
 
