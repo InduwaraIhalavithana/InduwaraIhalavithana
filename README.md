@@ -166,7 +166,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **Docker + uv** | Docker starts the databases with one command; uv installs the exact Python libraries. |
 | **GitHub Actions** | Runs all the checks on every pull request. |
 
-**[View the code](https://github.com/InduwaraIhalavithana/Conference-Manager)** · **[Everything explained in plain words](https://github.com/InduwaraIhalavithana/Conference-Manager/blob/main/docs/FEATURES_AND_TECH.md)**
+**[View the code](https://github.com/InduwaraIhalavithana/Conference-Manager)** · **[Demo video](https://lnkd.in/p/gj-ebwA3)** · **[Everything explained in plain words](https://github.com/InduwaraIhalavithana/Conference-Manager/blob/main/docs/FEATURES_AND_TECH.md)**
 
 ---
 
