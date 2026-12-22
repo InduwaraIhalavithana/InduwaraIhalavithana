@@ -6,5 +6,5 @@
 <circle cx="960" cy="145" r="72" fill="#fff" opacity=".07"/></g>
 <g font-family="Segoe UI,Helvetica,Arial,sans-serif" fill="#fff">
 <text x="60" y="72" font-size="52" font-weight="700">My Portfolio</text>
-<text x="60" y="116" font-size="27" opacity=".95">My work, research and CV in three languages</text>
+<text x="60" y="116" font-size="27" opacity=".95">My work, research, CV and a free study guide</text>
 </g></svg>

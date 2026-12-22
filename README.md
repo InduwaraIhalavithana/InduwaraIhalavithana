@@ -17,7 +17,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | [ConferenceHub](#conferencehub) | Run a conference from sign-up to check-in | Next.js, GraphQL, FastAPI, MongoDB |
 | [SmartAgri](#smartagri) | AI crop advice and a marketplace for farmers (team of 4) | React, FastAPI, XGBoost, PostgreSQL |
 | [Network Automation Lab](#network-automation-lab) | Set up a server's network with one command | Ansible, Ubuntu Server, Netplan |
-| [My Portfolio](#my-portfolio) | My website, in three languages | Next.js, TypeScript, Tailwind CSS |
+| [My Portfolio](#my-portfolio) | My website, with a free study guide | Next.js, TypeScript, Tailwind CSS |
 
 ---
 
@@ -284,7 +284,7 @@ I gave a server a fixed network address by typing every step, then changed its n
 
 <a href="https://induwara-ihalavithana.vercel.app"><img src="assets/b-pf.svg" alt="My Portfolio" width="100%"></a>
 
-My website, in English, Sinhala and Tamil, with light and dark themes: project case studies, labs, research, my CV, and a free study guide of 31 slide decks for students who want to become full-stack or AI/ML engineers.
+My website, with light and dark themes: project case studies, labs, research, my CV, and a free study guide of 26 slide decks for students who want to become full-stack or AI/ML engineers.
 
 <p>
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-475569?style=for-the-badge&logo=nextdotjs&logoColor=white">
@@ -298,7 +298,7 @@ My website, in English, Sinhala and Tamil, with light and dark themes: project c
 <img alt="Vercel" src="https://img.shields.io/badge/Vercel-475569?style=for-the-badge&logo=vercel&logoColor=white">
 </p>
 
-<a href="https://induwara-ihalavithana.vercel.app"><img src="assets/portfolio-aurora.png" alt="Portfolio home page" width="70%"></a>
+<a href="https://induwara-ihalavithana.vercel.app"><img src="assets/portfolio-home.png" alt="Portfolio home page" width="70%"></a>
 
 #### What each technology does, in plain words
 
