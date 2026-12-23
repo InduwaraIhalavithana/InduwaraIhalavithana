@@ -184,7 +184,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Safe demo checkout:** marketplace payments are simulated
 - **Live updates and alerts:** orders change on screen at once, and background jobs send weather alerts and task reminders
 - **Account safety:** email verification, download your data, delete your account
-- **930 passing tests:** 482 backend, 102 frontend and 346 browser tests
+- **981 passing tests:** 526 backend, 106 frontend and 349 browser tests
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -241,7 +241,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **Open-Meteo** | An outside service that supplies the live weather and forecast. |
 | **jsPDF** | Creates PDF files in the browser. |
 | **Docker + nginx** | Docker packs the services; nginx directs each visitor to the right one. |
-| **Azure** | The cloud computer set up to host the site (the demo is paused at times to save credit). |
+| **Azure** | The cloud computer the site was deployed to (that server has since been removed). |
 | **pytest + Vitest + Playwright** | Test the server, the website's code, and real journeys in a browser. |
 | **GitHub Actions** | Tests every change, then builds and publishes the Docker images. |
 
