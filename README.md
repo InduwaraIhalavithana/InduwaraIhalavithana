@@ -32,7 +32,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 - **Nothing is given away twice**, even if many people ask in the same second
 - **Live updates** for stock, requests and notifications, without reloading the page
 - **Made for everyone:** three languages, light and dark themes, phone layout, installable as an app, low-data mode
-- **841 automatic tests:** 652 unit tests and 189 in a real browser, with accessibility checks in all three languages
+- **887 automatic tests:** 698 unit tests and 189 in a real browser, with accessibility checks in all three languages
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
