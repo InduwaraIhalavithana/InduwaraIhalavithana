@@ -7,7 +7,7 @@
 <a href="mailto:induwara.ihalavithana@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge"></a>
 </p>
 
-I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva Wellassa University of Sri Lanka (graduating 2027). I look for problems people face in Sri Lanka and build the whole solution: the database, the server, the AI model where it helps, the screens people use, and the tests that keep it working. My three platforms work in **English, සිංහල and தமிழ்**.
+I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva Wellassa University of Sri Lanka (graduating 2027). I look for problems people face in Sri Lanka and build the whole solution: the database, the server, the AI model where it helps, the screens people use, and the tests that keep it working. My four platforms work in **English, සිංහල and தமிழ்**.
 
 **Open to software engineering and AI/ML internships and graduate roles.**
 
@@ -15,6 +15,7 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 |---|---|---|
 | [Sharing Excess](#sharing-excess) | Give spare food and essentials to people nearby | Django, HTMX, PostGIS, Celery |
 | [ConferenceHub](#conferencehub) | Run a conference from sign-up to check-in | Next.js, GraphQL, FastAPI, MongoDB |
+| [LandAlert](#landalert) | Warn others about a flood, a blocked road or a power cut | Java, Spring Boot, Angular, Oracle |
 | [SmartAgri](#smartagri) | AI crop advice and a marketplace for farmers (team of 4) | React, FastAPI, XGBoost, PostgreSQL |
 | [Network Automation Lab](#network-automation-lab) | Set up a server's network with one command | Ansible, Ubuntu Server, Netplan |
 | [My Portfolio](#my-portfolio) | My website, with a free study guide | Next.js, TypeScript, Tailwind CSS |
@@ -167,6 +168,75 @@ I'm a final-year **BSc (Hons) Computer Science and Technology** student at Uva W
 | **GitHub Actions** | Runs all the checks on every pull request. |
 
 **[View the code](https://github.com/InduwaraIhalavithana/Conference-Manager)** · **[Demo video](https://lnkd.in/p/gj-ebwA3)** · **[Everything explained in plain words](https://github.com/InduwaraIhalavithana/Conference-Manager/blob/main/docs/FEATURES_AND_TECH.md)**
+
+---
+
+## LandAlert
+
+<a href="https://github.com/InduwaraIhalavithana/LandAlert"><img src="assets/b-la.svg" alt="LandAlert" width="100%"></a>
+
+**The problem:** when a road floods or a tree falls on a power line, the people who see it have no simple place to tell everyone else.
+
+**The solution:** a person with an account chooses what they see and sets a pin on the street map. Others confirm it, say it is not true, or say it is over. Everyone can read the warnings without an account. They end by themselves after some hours. The warnings are not official, and every page says so.
+
+- **Private:** nobody sees who posted, comments show "Member 1" and "Member 2", and the site never asks where you are
+- **Reading goes on when the database is down:** the last known list stays, and the page says how old it is
+- **"Notify me" emails** when a warning is confirmed, disputed, cleared or hidden
+- **1,256 automatic tests:** 196 for the API on a real Oracle database, 828 for the website and 232 in a real browser
+
+It runs on one computer and is not hosted online. All warnings in the pictures are made up. The street map is © OpenStreetMap contributors.
+
+<p>
+<img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=for-the-badge">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-4B8B2B?style=for-the-badge&logo=springboot&logoColor=white">
+<img alt="Angular" src="https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img alt="Oracle Database" src="https://img.shields.io/badge/Oracle%20Database-B3261E?style=for-the-badge">
+<img alt="Flyway" src="https://img.shields.io/badge/Flyway-B91C1C?style=for-the-badge&logo=flyway&logoColor=white">
+<img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-3F6212?style=for-the-badge&logo=leaflet&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<img alt="nginx" src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+<img alt="JUnit" src="https://img.shields.io/badge/JUnit-1F7A4D?style=for-the-badge&logo=junit5&logoColor=white">
+<img alt="Vitest" src="https://img.shields.io/badge/Vitest-5B7F16?style=for-the-badge&logo=vitest&logoColor=white">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/la-warnings.jpg" alt="every active warning on a map and as a list, in dark mode" width="100%"><br><sub><b>Warnings</b>: every active warning on a map and as a list, in dark mode</sub></td>
+<td width="50%" valign="top"><img src="assets/la-warning.jpg" alt="how sure it is, when it ends, what to do and who to call" width="100%"><br><sub><b>One warning</b>: how sure it is, when it ends, what to do and who to call</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/la-comments.jpg" alt="numbers instead of names" width="100%"><br><sub><b>Votes and comments</b>: numbers instead of names</sub></td>
+<td width="50%" valign="top"><img src="assets/la-post.jpg" alt="choose the type and set the pin" width="100%"><br><sub><b>Post a warning</b>: choose the type and set the pin</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/la-sinhala.jpg" alt="the same page in another language" width="100%"><br><sub><b>Sinhala</b>: the same page in another language</sub></td>
+<td width="50%" valign="top"><img src="assets/la-help.jpg" alt="emergency numbers and short answers" width="100%"><br><sub><b>Help</b>: emergency numbers and short answers</sub></td>
+</tr>
+</table>
+
+#### What each technology does, in plain words
+
+| Technology | What it does in this project |
+|---|---|
+| **Java + Spring Boot** | The engine: takes requests, checks the rules and sends emails in the background. |
+| **Spring Security + Spring Session** | Sign-in with a cookie that scripts cannot read. Sessions are kept in the database. |
+| **Angular + TypeScript** | Build the pages. A text missing in Sinhala or Tamil stops the build. |
+| **Oracle Database** | Stores accounts, warnings, votes and comments. |
+| **PL/SQL** | The rules for posting and voting live inside the database, where two people acting at the same moment meet. |
+| **Flyway** | Changes the tables step by step, the same way on every computer. |
+| **Leaflet + OpenStreetMap** | The street map with the pin. It loads only when you choose it. |
+| **JTS** | Works out which of the 340 areas a pin is in. |
+| **nginx** | The front door: sends the pages and strict security rules. |
+| **Docker Compose** | Starts everything with a double-click. |
+| **Mailpit** | A test inbox, so no email leaves the computer. |
+| **JUnit + Testcontainers** | Test the API on a real Oracle that starts just for the tests. |
+| **Playwright + axe** | A robot that clicks through the real site, and a checker for accessibility. |
+| **GitHub Actions** | Runs all the checks when code changes. |
+
+**[View the code](https://github.com/InduwaraIhalavithana/LandAlert)** · **[What was measured, and what was not checked](https://github.com/InduwaraIhalavithana/LandAlert#measured-and-not-checked)**
 
 ---
 
@@ -347,6 +417,7 @@ The aim is to make every step of a medicine's journey traceable and to flag unus
 <p>
 <img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-475569?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img alt="Angular" src="https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white">
 <img alt="HTMX" src="https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white">
 <img alt="Alpine.js" src="https://img.shields.io/badge/Alpine.js-5B8A9A?style=for-the-badge&logo=alpinedotjs&logoColor=white">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white">
@@ -358,12 +429,14 @@ The aim is to make every step of a medicine's journey traceable and to flag unus
 <p>
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
 <img alt="Django" src="https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&logo=django&logoColor=white">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-4B8B2B?style=for-the-badge&logo=springboot&logoColor=white">
 <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white">
 <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-B91C1C?style=for-the-badge&logo=sqlalchemy&logoColor=white">
 <img alt="Celery" src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white">
 <img alt="WebSockets" src="https://img.shields.io/badge/WebSockets-6D28D9?style=for-the-badge">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
 <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge">
+<img alt="Oracle Database" src="https://img.shields.io/badge/Oracle%20Database-B3261E?style=for-the-badge">
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-2E7D32?style=for-the-badge&logo=mongodb&logoColor=white">
 <img alt="Redis" src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white">
 </p>
@@ -390,6 +463,7 @@ The aim is to make every step of a medicine's journey traceable and to flag unus
 **Testing and quality**
 <p>
 <img alt="pytest" src="https://img.shields.io/badge/pytest-0A7EA4?style=for-the-badge&logo=pytest&logoColor=white">
+<img alt="JUnit" src="https://img.shields.io/badge/JUnit-1F7A4D?style=for-the-badge&logo=junit5&logoColor=white">
 <img alt="Vitest" src="https://img.shields.io/badge/Vitest-5B7F16?style=for-the-badge&logo=vitest&logoColor=white">
 <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge">
 <img alt="axe" src="https://img.shields.io/badge/axe-663399?style=for-the-badge">
