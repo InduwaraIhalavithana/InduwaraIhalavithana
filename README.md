@@ -236,7 +236,7 @@ It runs on one computer and is not hosted online. All warnings in the pictures a
 | **Playwright + axe** | A robot that clicks through the real site, and a checker for accessibility. |
 | **GitHub Actions** | Runs all the checks when code changes. |
 
-**[View the code](https://github.com/InduwaraIhalavithana/LandAlert)** · **[What was measured, and what was not checked](https://github.com/InduwaraIhalavithana/LandAlert#measured-and-not-checked)**
+**[View the code](https://github.com/InduwaraIhalavithana/LandAlert)** · **[Demo video](https://lnkd.in/p/gw75mq8S)** · **[What was measured, and what was not checked](https://github.com/InduwaraIhalavithana/LandAlert#measured-and-not-checked)**
 
 ---
 
