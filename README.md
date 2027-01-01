@@ -2,9 +2,9 @@
 
 <p align="center">
 <a href="https://induwara-ihalavithana.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/induwara-ihalavithana-06a998342"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-<a href="https://induwara-ihalavithana.vercel.app/cv/Induwara-Ihalavithana-CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-1E40AF?style=for-the-badge"></a>
-<a href="mailto:induwara.ihalavithana@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/induwara-ihalavithana-06a998342"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge"></a>
+<a href="https://induwara-ihalavithana.vercel.app/cv/Induwara-Ihalavithana-CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-334155?style=for-the-badge"></a>
+<a href="mailto:induwara.ihalavithana@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge"></a>
 </p>
 
 Final-year **BSc (Hons) Computer Science and Technology** student at Uva Wellassa University of Sri Lanka (graduating 2027). I build complete solutions to problems people face in Sri Lanka, from database to screens and tests. My four platforms work in **English, සිංහල and தமிழ்**.
@@ -34,12 +34,12 @@ Homes, hotels, shops and temples post the food and essentials they can spare, an
 - **887 automatic tests**, 189 of them in a real browser
 
 <p>
-<img alt="Django" src="https://img.shields.io/badge/Django-1E40AF?style=for-the-badge&logo=django&logoColor=white">
-<img alt="HTMX" src="https://img.shields.io/badge/HTMX-1E40AF?style=for-the-badge&logo=htmx&logoColor=white">
-<img alt="PostgreSQL and PostGIS" src="https://img.shields.io/badge/PostgreSQL%20%2B%20PostGIS-1E40AF?style=for-the-badge&logo=postgresql&logoColor=white">
-<img alt="Redis" src="https://img.shields.io/badge/Redis-1E40AF?style=for-the-badge&logo=redis&logoColor=white">
-<img alt="Celery" src="https://img.shields.io/badge/Celery-1E40AF?style=for-the-badge&logo=celery&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1E40AF?style=for-the-badge&logo=docker&logoColor=white">
+<img alt="Django" src="https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&logo=django&logoColor=white">
+<img alt="HTMX" src="https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white">
+<img alt="PostgreSQL and PostGIS" src="https://img.shields.io/badge/PostgreSQL%20%2B%20PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+<img alt="Redis" src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white">
+<img alt="Celery" src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 </p>
 
 <table>
@@ -65,12 +65,12 @@ Organizers publish an event; attendees register without an account, confirm with
 - **Over 500 automatic tests**, including 269 runs in a real browser
 
 <p>
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1E40AF?style=for-the-badge&logo=nextdotjs&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1E40AF?style=for-the-badge&logo=typescript&logoColor=white">
-<img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-1E40AF?style=for-the-badge&logo=graphql&logoColor=white">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1E40AF?style=for-the-badge&logo=fastapi&logoColor=white">
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-1E40AF?style=for-the-badge&logo=mongodb&logoColor=white">
-<img alt="Redis" src="https://img.shields.io/badge/Redis-1E40AF?style=for-the-badge&logo=redis&logoColor=white">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-475569?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+<img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-2E7D32?style=for-the-badge&logo=mongodb&logoColor=white">
+<img alt="Redis" src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white">
 </p>
 
 <table>
@@ -96,12 +96,12 @@ People pin a flood, blocked road or power cut on a map, and others confirm it, d
 - **1,256 automatic tests**, the API ones on a real Oracle database
 
 <p>
-<img alt="Java" src="https://img.shields.io/badge/Java-1E40AF?style=for-the-badge">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-1E40AF?style=for-the-badge&logo=springboot&logoColor=white">
-<img alt="Angular" src="https://img.shields.io/badge/Angular-1E40AF?style=for-the-badge&logo=angular&logoColor=white">
-<img alt="Oracle Database and PL/SQL" src="https://img.shields.io/badge/Oracle%20%2B%20PL%2FSQL-1E40AF?style=for-the-badge">
-<img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-1E40AF?style=for-the-badge&logo=leaflet&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1E40AF?style=for-the-badge&logo=docker&logoColor=white">
+<img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=for-the-badge">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-4B8B2B?style=for-the-badge&logo=springboot&logoColor=white">
+<img alt="Angular" src="https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white">
+<img alt="Oracle Database and PL/SQL" src="https://img.shields.io/badge/Oracle%20%2B%20PL%2FSQL-B3261E?style=for-the-badge">
+<img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-3F6212?style=for-the-badge&logo=leaflet&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 </p>
 
 <table>
@@ -129,12 +129,12 @@ Farmers enter soil and climate details, and an AI model suggests the three best 
 - **981 passing tests**, 349 of them in a browser
 
 <p>
-<img alt="React" src="https://img.shields.io/badge/React-1E40AF?style=for-the-badge&logo=react&logoColor=white">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1E40AF?style=for-the-badge&logo=fastapi&logoColor=white">
-<img alt="XGBoost and Random Forest" src="https://img.shields.io/badge/XGBoost%20%2B%20Random%20Forest-1E40AF?style=for-the-badge">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1E40AF?style=for-the-badge&logo=postgresql&logoColor=white">
-<img alt="Redis and Celery" src="https://img.shields.io/badge/Redis%20%2B%20Celery-1E40AF?style=for-the-badge&logo=redis&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1E40AF?style=for-the-badge&logo=docker&logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+<img alt="XGBoost and Random Forest" src="https://img.shields.io/badge/XGBoost%20%2B%20Random%20Forest-1769AA?style=for-the-badge">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+<img alt="Redis and Celery" src="https://img.shields.io/badge/Redis%20%2B%20Celery-D82C20?style=for-the-badge&logo=redis&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 </p>
 
 <table>
@@ -155,10 +155,10 @@ Farmers enter soil and climate details, and an AI model suggests the three best 
 I set a server's network address by hand, then changed its network settings with one Ansible command from a second machine.
 
 <p>
-<img alt="Ansible" src="https://img.shields.io/badge/Ansible-1E40AF?style=for-the-badge&logo=ansible&logoColor=white">
-<img alt="Ubuntu Server" src="https://img.shields.io/badge/Ubuntu%20Server-1E40AF?style=for-the-badge&logo=ubuntu&logoColor=white">
-<img alt="Netplan" src="https://img.shields.io/badge/Netplan-1E40AF?style=for-the-badge">
-<img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-1E40AF?style=for-the-badge&logo=virtualbox&logoColor=white">
+<img alt="Ansible" src="https://img.shields.io/badge/Ansible-C00000?style=for-the-badge&logo=ansible&logoColor=white">
+<img alt="Ubuntu Server" src="https://img.shields.io/badge/Ubuntu%20Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+<img alt="Netplan" src="https://img.shields.io/badge/Netplan-7A3E9D?style=for-the-badge">
+<img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white">
 </p>
 
 **[Code](https://github.com/InduwaraIhalavithana/Network-Automation-Lab)** · **[Demo video](https://lnkd.in/p/gkB9Xt8K)**
@@ -172,10 +172,10 @@ I set a server's network address by hand, then changed its network settings with
 Project case studies, labs, research, my CV and a **free study guide of 26 slide decks** for future full-stack and AI/ML engineers.
 
 <p>
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1E40AF?style=for-the-badge&logo=nextdotjs&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1E40AF?style=for-the-badge&logo=typescript&logoColor=white">
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-1E40AF?style=for-the-badge&logo=tailwindcss&logoColor=white">
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1E40AF?style=for-the-badge&logo=vercel&logoColor=white">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-334155?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-334155?style=for-the-badge&logo=typescript&logoColor=white">
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-334155?style=for-the-badge&logo=tailwindcss&logoColor=white">
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-334155?style=for-the-badge&logo=vercel&logoColor=white">
 </p>
 
 **[Visit the site](https://induwara-ihalavithana.vercel.app)** · **[Code](https://github.com/InduwaraIhalavithana/My-Portfolio)**
